@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "fluxonlab_skill_manifest_v1",
+  "name": "fluxonlab",
+  "version": "0.3.0",
+  "files": [
+    {
+      "path": "fluxonlab/references/connect.md",
+      "sha256": "505a3b843364ebbe4fcde7f382291e5d6708279f44e144a7ea696094d8b26d4e",
+      "bytes": 1769
+    },
+    {
+      "path": "fluxonlab/references/credits.md",
+      "sha256": "f3e7552dd620a511d75e5dcebab54faf4488fc0d3d379c2ed83e5c7daeaf4ebd",
+      "bytes": 2683
+    },
+    {
+      "path": "fluxonlab/references/recipes.md",
+      "sha256": "84bc20dd626203a00d2f9f1fa0ab4d37d33aeb06e9e212973f8bf1298c553cbb",
+      "bytes": 10298
+    },
+    {
+      "path": "fluxonlab/references/safety.md",
+      "sha256": "bde809f40380c32dea79c7c8b68cc63a6bbbc66ab1aa65dfe03f8dadf94fb6fa",
+      "bytes": 1511
+    },
+    {
+      "path": "fluxonlab/references/tools.md",
+      "sha256": "70e7c08db455a128bc8e917d26c73219139a95497b7a3098dc90926368d04561",
+      "bytes": 11119
+    },
+    {
+      "path": "fluxonlab/SKILL.md",
+      "sha256": "b2679fb37dc28176c4eb3c22c503b5444eca86869d10a93f18707b96ed8d173d",
+      "bytes": 7531
+    }
+  ]
+}
