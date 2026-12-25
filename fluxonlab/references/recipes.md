@@ -25,7 +25,7 @@ Labs has over a hundred AI modes for copy, translation, documents, research, dat
 6. Read `fluxon_labs_text_status` every few seconds until the state is `succeeded`, `failed` or `cancelled`. After `succeeded`,
    call `fluxon_labs_text_result` with the `jobId` and the same `request`.
 
-Leave `assets` empty. A mode that needs a stored file cannot be used from here, because no tool uploads one. Ask the member to
+Leave `assets` empty. A Labs text mode takes no file from here: an upload link works for media services only. Ask the member to
 paste the text, or send them to [Labs](https://app.fluxonlab.com/labs/) on the website.
 
 `purpose` is the mode id without `labs.`. The `requestId` inside the request belongs to the request. The one beside it

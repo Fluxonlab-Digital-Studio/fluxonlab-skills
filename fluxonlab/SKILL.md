@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Needs a FluxonLab account and an app that supports remote MCP servers with OAuth sign-in (https://app.fluxonlab.com/mcp)."
 metadata:
   author: "FluxonLab"
-  version: "0.3.0"
+  version: "0.4.0"
   homepage: "https://fluxonlab.com/mcp/"
 ---
 
@@ -68,9 +68,9 @@ The same six steps work for all media services.
    `cancelled`, tell the member what happened and what `charge` shows.
 
 **Services that start from a file** need an id in a field ending in `AssetId`, for example `imageAssetId` in photo editing,
-upscaling, image to video or dubbing. No tool in this connection uploads a file, so do not ask the member for an id. Tell them
-to do that job in [Labs](https://app.fluxonlab.com/labs/) on the website. These services need only text: `text-to-image`,
-`text-to-video`, `text-to-speech`, `sound-effects`, `music-generation` and `text-to-3d`.
+upscaling or dubbing. Get that id first, as [files.md](references/files.md) describes: with `fluxon_upload_link_create` for a
+file the member has, or with `fluxon_output_reuse` for a file an earlier job made. Neither spends FC. These services need only
+text: `text-to-image`, `text-to-video`, `text-to-speech`, `sound-effects`, `music-generation` and `text-to-3d`.
 
 Example, one square image. First the price:
 
@@ -116,11 +116,13 @@ happened to the credits.
 | `insufficient_scope` | The connection lacks a permission. Ask the member to reconnect and approve it. |
 | `MEMBERSHIP_REQUIRED` or a forbidden tool | The tool needs a Creator, Pro or Scale membership. Say so once, with the [pricing page](https://fluxonlab.com/pricing/). |
 | `INVALID_SCHEMA` | Compare your input with the tool's schema, fix it and call again. |
+| `FACE_REFERENCE_NOT_ALLOWED` or `OUTPUT_NOT_PROMOTABLE` | This input takes only an image FluxonLab generated itself. See [files.md](references/files.md#pictures-of-people). |
 | `DESKTOP_ONLY` | The tool belongs to the Fluxon Bot desktop app. Use another path. |
 | A content refusal | Explain it in plain words. Do not rephrase the request to get around it. |
 
 ## Read when needed
 
+- [files.md](references/files.md): giving a service a file of the member, or a file an earlier job made.
 - [recipes.md](references/recipes.md): step by step for Labs text, prompts, libraries, FlowHub, Design Studio, Motion, projects.
 - [credits.md](references/credits.md): which tools spend FC, what each one accepts and how retries work.
 - [safety.md](references/safety.md): approvals, outside effects, people in pictures, private links.

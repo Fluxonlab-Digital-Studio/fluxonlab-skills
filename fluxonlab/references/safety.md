@@ -16,6 +16,7 @@ with the member's own voice only. When a picture needs a person who does not exi
 **Refusals.** When a tool refuses content, explain why in plain words. Do not reword the request to get past the refusal.
 
 **Private files.** Download links are short-lived and belong to the member. Do not post them anywhere else, and do not write them
-into files, commits or logs. Fetch a fresh link when one has expired.
+into files, commits or logs. Fetch a fresh link when one has expired. An upload link lets whoever holds it add one file to the
+member's account: give it to the member only.
 
 **Licenses.** Sounds, clips and stock images carry their license in the result. Pass the license and any credit line on with the item.

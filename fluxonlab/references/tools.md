@@ -1,6 +1,6 @@
 # FluxonLab tools
 
-The 78 tools an assistant uses, generated from the MCP server. "Free" tools work on every plan, "Paid" tools need a Creator, Pro or Scale
+The 81 tools an assistant uses, generated from the MCP server. "Free" tools work on every plan, "Paid" tools need a Creator, Pro or Scale
 membership. The words after the plan are the permission the connection needs. Your app shows the input of each tool.
 
 ## Account and capabilities
@@ -18,6 +18,12 @@ membership. The words after the plan are the permission the connection needs. Yo
 - `fluxon_jobs_list` (Free; jobs:read): List your service jobs one page at a time, optionally for one service.
 - `fluxon_job_cancel` (Free; services:run): Ask for one of your running service jobs to stop.
 - `fluxon_outputs_list` (Free; outputs:read): List the files a finished service job made, each with a short-lived download link.
+
+## Files for a service
+
+- `fluxon_upload_link_create` (Free; assets:write): Get a one-time link for a file that a service needs, such as the photo to edit or the video to dub.
+- `fluxon_upload_get` (Free; assets:write): Read whether the file of an upload link has arrived.
+- `fluxon_output_reuse` (Free; assets:write, outputs:read): Turn a file that one of your finished jobs made into the input of the next job, for example a generated image into an upscale or a video into a dubbing.
 
 ## Prompt library
 
