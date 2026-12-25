@@ -6,7 +6,7 @@ This skill teaches an AI app how to work in your [FluxonLab](https://fluxonlab.c
 get a price, when to wait for your yes, and how to deliver the files. It follows the [Agent Skills](https://agentskills.io)
 format and works with the FluxonLab MCP server.
 
-Version 0.4.0.
+Version 0.4.1.
 
 ## Get the skill
 

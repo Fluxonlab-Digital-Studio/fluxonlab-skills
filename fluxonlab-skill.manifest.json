@@ -1,7 +1,7 @@
 {
   "schemaVersion": "fluxonlab_skill_manifest_v1",
   "name": "fluxonlab",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "files": [
     {
       "path": "fluxonlab/references/connect.md",
@@ -15,8 +15,8 @@
     },
     {
       "path": "fluxonlab/references/files.md",
-      "sha256": "8e3a8369722b1fcadc274a53d7a1ebb6cbdbd811866661ce69c73714cf29bfd2",
-      "bytes": 3346
+      "sha256": "23ac3b179697511efe9c20a3e074d99873d13753f9b6ba679b2d70cf72eeba98",
+      "bytes": 3654
     },
     {
       "path": "fluxonlab/references/recipes.md",
@@ -35,7 +35,7 @@
     },
     {
       "path": "fluxonlab/SKILL.md",
-      "sha256": "9ff7e84db3da6a4d13cf4f4d25c6ae808e7b85f549b5343b296447fa750823ab",
+      "sha256": "af5da53ab139a0eb59a35b1f9b71a23f4d681eb5aa3f1791e2cd4a90ba56cc05",
       "bytes": 7840
     }
   ]

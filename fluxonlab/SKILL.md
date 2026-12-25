@@ -5,7 +5,7 @@ license: MIT
 compatibility: "Needs a FluxonLab account and an app that supports remote MCP servers with OAuth sign-in (https://app.fluxonlab.com/mcp)."
 metadata:
   author: "FluxonLab"
-  version: "0.4.0"
+  version: "0.4.1"
   homepage: "https://fluxonlab.com/mcp/"
 ---
 

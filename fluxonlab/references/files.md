@@ -7,8 +7,8 @@ ends in `AssetId`. There are two ways to get one. Both are free, and both keep t
 
 1. Call `fluxon_upload_link_create` with the `serviceId` that will use the file, for example `background-removal`. Add
    `locale` (`en`, `de` or `tr`) when you know the member's language.
-2. Give the member `pageUrl` as a link, and say which file you need. `accepts` lists the formats, `maxImageBytes` and
-   `maxMediaBytes` the size limits.
+2. Give the member `pageUrl` as a link, and say which file you need. `accepts` lists the formats, `maxImageBytes`,
+   `maxMediaBytes` and `maxMediaSeconds` the limits of this service. Tell the member when a recording has to be short.
 3. Wait until the member writes that the file is uploaded. Do not poll while you wait.
 4. Call `fluxon_upload_get` with the `uploadId`. When `state` is `ready`, `file.assetId` is the id. For a recording,
    `file.durationMs` is the value for `sourceDurationMs`.
@@ -23,6 +23,8 @@ to open the page. Use only a file the member named for this job:
 ```bash
 curl --fail-with-body --upload-file photo.jpg "<uploadUrl>"
 ```
+
+One request carries up to 100 MB. Give the member the page for a larger file: it sends files up to `maxMediaBytes` in parts.
 
 The answer holds the same `assetId`. Treat both addresses like a password until they are used: whoever has one can add a file
 to this account.
@@ -52,6 +54,7 @@ uploaded.
 |---|---|
 | `MEDIA_FORMAT_UNSUPPORTED` | The service does not take this format. Ask for one from `accepts`. |
 | `MEDIA_TOO_LARGE` | Ask for a smaller or shorter file. An enlarged image can be too large to go in again. |
+| `MEDIA_DURATION_INVALID` | The recording is longer than `maxMediaSeconds`. Ask for a shorter one. |
 | `UPLOAD_NOT_FOUND` | The `uploadId` is wrong or older than a day. Make a new link. |
 | `state` is `expired` | Nobody used the link in time. Make a new one when the member is ready. |
 | `output_not_found` or `OUTPUT_NOT_FOUND` | The `outputId` does not belong to this job. Read `fluxon_outputs_list` again. |
